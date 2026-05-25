@@ -1,0 +1,7 @@
+.env
+**/.env
+__pycache__/
+*.pyc
+*.pkl
+backend/contacts.log
+backend/index_cache.pkl
